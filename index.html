@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>星際生存｜街機遊戲</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">ARCADE / SURVIVAL MODE</p>
+        <h1>星際生存</h1>
+        <p class="subtitle">駕駛你的飛船，躲避隕石並擊退敵方無人機。</p>
+      </div>
+      <div class="status">
+        <span class="status-dot"></span>
+        <span id="gameStatus">待命中</span>
+      </div>
+    </header>
+
+    <section class="dashboard">
+      <div class="stat">
+        <span>分數</span>
+        <strong id="score">000000</strong>
+      </div>
+      <div class="stat">
+        <span>最高紀錄</span>
+        <strong id="best">000000</strong>
+      </div>
+      <div class="stat">
+        <span>生命值</span>
+        <strong id="lives">♥ ♥ ♥</strong>
+      </div>
+      <div class="stat">
+        <span>波次</span>
+        <strong id="wave">01</strong>
+      </div>
+    </section>
+
+    <section class="game-layout">
+      <div class="game-frame">
+        <canvas id="gameCanvas" width="900" height="560"
+          aria-label="星際生存遊戲畫面"></canvas>
+
+        <div class="overlay" id="overlay">
+          <div class="overlay-card">
+            <p class="eyebrow">MISSION CONTROL</p>
+            <h2 id="overlayTitle">準備好出發了嗎？</h2>
+            <p id="overlayText">
+              移動飛船閃避隕石，按下空白鍵發射能量彈。
+              生存越久，分數越高。
+            </p>
+            <button id="startBtn">
+              開始遊戲 <span>→</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="side-panel">
+        <div class="panel-block">
+          <h3><span class="tiny-icon">✦</span> 任務目標</h3>
+          <p>盡可能長時間存活，摧毀敵方無人機並收集能量核心。</p>
+
+          <div class="objective">
+            <span>01</span>
+            <div>
+              <b>閃避隕石</b>
+              <small>碰撞會損失生命值</small>
+            </div>
+          </div>
+
+          <div class="objective">
+            <span>02</span>
+            <div>
+              <b>擊退敵機</b>
+              <small>每架敵機可獲得 100 分</small>
+            </div>
+          </div>
+
+          <div class="objective">
+            <span>03</span>
+            <div>
+              <b>提升波次</b>
+              <small>每 20 秒提高遊戲難度</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel-block controls">
+          <h3><span class="tiny-icon">⌘</span> 操作方式</h3>
+
+          <div class="key-row">
+            <span class="key">W</span>
+            <span class="key">A</span>
+            <span class="key">S</span>
+            <span class="key">D</span>
+            <small>或方向鍵移動</small>
+          </div>
+
+          <div class="key-row">
+            <span class="key wide">SPACE</span>
+            <small>發射能量彈</small>
+          </div>
+
+          <div class="key-row">
+            <span class="key wide">P</span>
+            <small>暫停 / 繼續</small>
+          </div>
+        </div>
+
+        <div class="tip">
+          <span>TIP</span>
+          持續移動比停在原地更容易避開隕石。
+        </div>
+      </aside>
+    </section>
+
+    <footer>
+      星際生存 <span>•</span> 使用鍵盤操作 <span>•</span> 單機遊戲
+    </footer>
+  </main>
+</body>
+</html>
